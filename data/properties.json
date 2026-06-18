@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "title": "Luxury Villa",
+    "location": "Lahore",
+    "price": 15000000,
+    "image": "/images/villa.jpg"
+  },
+  {
+    "id": 2,
+    "title": "Modern Apartment",
+    "location": "Islamabad",
+    "price": 8500000,
+    "image": "/images/apartment.jpg"
+  },
+  {
+    "id": 3,
+    "title": "Commercial Plaza",
+    "location": "Rawalpindi",
+    "price": 25000000,
+    "image": "/images/plaza.jpg"
+  }
+]
